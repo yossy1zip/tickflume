@@ -1,0 +1,36 @@
+[package]
+name = "tickflume"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Local public market-data WebSocket multiplexer, HTTP/WS/UDS distributor, and daily zstd recorder"
+repository = "https://github.com/yossy1zip/tickflume"
+readme = "README.md"
+keywords = ["crypto", "websocket", "orderbook", "market-data", "zstd"]
+categories = ["network-programming", "asynchronous"]
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = { version = "0.28", features = ["rustls-tls-webpki-roots"] }
+futures-util = "0.3"
+tokio-util = { version = "0.7", features = ["codec"] }
+axum = { version = "0.8", features = ["ws"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+zstd = "0.13"
+clap = { version = "4", features = ["derive"] }
+chrono = "0.4"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+toml = "0.8"
+rand = "0.9"
+fs2 = "0.4"
+httpdate = "1"
+ryu = "1"
+itoa = "1"
+memchr = "2"
+parking_lot = "0.12"
+
+[dev-dependencies]
+tempfile = "3"
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
