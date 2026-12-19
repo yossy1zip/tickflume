@@ -1,6 +1,6 @@
 # tickflume
 
-A local market-data flume that multiplexes public exchange WebSockets into HTTP/WS/UDS feeds and daily zstd archives.
+A crypto market-data recorder and relay: merges public exchange WebSockets into local HTTP/WS/UDS feeds and daily zstd archives.
 
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![CI](https://github.com/yossy1zip/tickflume/actions/workflows/ci.yml/badge.svg)](https://github.com/yossy1zip/tickflume/actions/workflows/ci.yml)
